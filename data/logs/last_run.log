@@ -1,1 +1,41 @@
-Wednesday: not an episode day (Mon, Tue, Thu). Nothing to do.
+    Claude unavailable (You've hit your weekly limit · resets 4am (UTC)); using Gemini for the rest of this run
+    Gemini model: gemini-3.8-flash
+  topic refill failed: Gemini failed: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== The two thousand eight financial crisis explained calmly, from houses to banks
+   -> /home/runner/work/quantengineofficial/quantengineofficial/outputs/the-two-thousand-eight-financial-crisis-explained-calmly-fro
+[1/10] writing script with Claude
+  outline
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/run.py", line 340, in <module>
+    main()
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/run.py", line 164, in main
+    script = write_script(topic, cfg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/script.py", line 289, in write_script
+    outline = ask_json(
+              ^^^^^^^^^
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/script.py", line 196, in ask_json
+    data = extract_json(ask_claude(prompt))
+                        ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/script.py", line 189, in ask_claude
+    return ask_gemini(prompt)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/script.py", line 118, in ask_gemini
+    raise RuntimeError(f"Gemini failed: {last}")
+RuntimeError: Gemini failed: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
