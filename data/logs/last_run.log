@@ -1,34 +1,44 @@
-== Venice: how a city on the water became the bank of the medieval world
-   -> /home/runner/work/quantengineofficial/quantengineofficial/outputs/venice-how-a-city-on-the-water-became-the-bank-of-the-mediev
+== The history of gold: why humans have treasured it for six thousand years
+   -> /home/runner/work/quantengineofficial/quantengineofficial/outputs/the-history-of-gold-why-humans-have-treasured-it-for-six-tho
 [1/10] writing script with Claude
   outline
     Claude unavailable (Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator.); using Gemini for the rest of this run
     Gemini model: gemini-3.8-flash
-  data charts: 1
-  chapter 1/12: 752 words
-  chapter 2/12: 725 words
-  chapter 3/12: 694 words
-  chapter 4/12: 816 words
-  chapter 5/12: 749 words
-  chapter 6/12: 746 words
-  chapter 7/12: 868 words
-  chapter 8/12: 821 words
-  chapter 9/12: 782 words
-  chapter 10/12: 868 words
-  chapter 11/12: 804 words
-  chapter 12/12: 774 words
+  data charts: 2
+  chapter 1/12: 795 words
+  chapter 2/12: 792 words
+  chapter 3/12: 737 words
+    batch 4-6 failed (Gemini failed: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+); writing one by one
+    Gemini gemini-3.8-flash daily quota used; switching to gemini-3.7-flash
+    Gemini gemini-3.7-flash daily quota used; switching to gemini-3.6-flash
+  chapter 4/12: 851 words
+  chapter 5/12: 862 words
+  chapter 6/12: 1040 words
+  chapter 7/12: 933 words
+  chapter 8/12: 860 words
+  chapter 9/12: 871 words
+  chapter 10/12: 915 words
+  chapter 11/12: 836 words
+  chapter 12/12: 643 words
   cold open
   science & TTS review
-    applied 18 fixes
-  companion: 6 moments at ~[6.8, 16.7, 28.3, 38.7, 50.1, 61.4] min
-[2/10] narrating 452 sentences on Kaggle (British narrator)
+    applied 4 fixes
+  companion: 6 moments at ~[7.7, 18.2, 29.4, 39.0, 50.2, 61.6] min
+[2/10] narrating 446 sentences on Kaggle (British narrator)
    kaggle push FAILED: ackages/kaggle/api/kaggle_api_extended.py", line 266, in <module>
     from ..models.upload_file import UploadFile
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/kaggle/models/upload_file.py", line 22, in <module>
     import six
 ModuleNotFoundError: No module named 'six'
-   GPU narration incomplete (0/452): whole episode with Kokoro bm_george
-   voice: {'engine': 'kokoro bm_george (fallback)', 'sentences': 452, 'voiced': 0, 'gpu_minutes': None, 'reason': 'incomplete GPU narration'}
+   GPU narration incomplete (0/446): whole episode with Kokoro bm_george
+   voice: {'engine': 'kokoro bm_george (fallback)', 'sentences': 446, 'voiced': 0, 'gpu_minutes': None, 'reason': 'incomplete GPU narration'}
 [2/10] narrating
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
@@ -38,7 +48,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   WeightNorm.apply(module, name, dim)
 Collecting en-core-web-sm==3.8.0
   Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 261.8 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 257.1 MB/s  0:00:00
 Installing collected packages: en-core-web-sm
 Successfully installed en-core-web-sm-3.8.0
 
@@ -48,41 +58,41 @@ Successfully installed en-core-web-sm-3.8.0
 You can now load the package via spacy.load('en_core_web_sm')
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
   warnings.warn(
-  voiced cold open (72 s)
-  voiced chapter 1/12 -> 8.1 min
-  voiced chapter 2/12 -> 15.1 min
-  voiced chapter 3/12 -> 21.3 min
-  voiced chapter 4/12 -> 28.6 min
-  voiced chapter 5/12 -> 35.4 min
-  voiced chapter 6/12 -> 42.2 min
-  voiced chapter 7/12 -> 49.7 min
-  voiced chapter 8/12 -> 57.1 min
-  voiced chapter 9/12 -> 64.1 min
-  voiced chapter 10/12 -> 72.1 min
-  voiced chapter 11/12 -> 79.3 min
-  voiced chapter 12/12 -> 86.3 min
-   narration: 86.5 min (kokoro bm_george)
+  voiced cold open (73 s)
+  voiced chapter 1/12 -> 7.9 min
+  voiced chapter 2/12 -> 14.8 min
+  voiced chapter 3/12 -> 21.1 min
+  voiced chapter 4/12 -> 28.9 min
+  voiced chapter 5/12 -> 36.3 min
+  voiced chapter 6/12 -> 45.7 min
+  voiced chapter 7/12 -> 54.3 min
+  voiced chapter 8/12 -> 62.0 min
+  voiced chapter 9/12 -> 70.1 min
+  voiced chapter 10/12 -> 78.3 min
+  voiced chapter 11/12 -> 86.2 min
+  voiced chapter 12/12 -> 92.1 min
+   narration: 92.3 min (kokoro bm_george)
 [3/10] fetching archive imagery, studio footage and drawing data charts
-    aic search failed 'Venetian lagoon landscape painting Turner': 403 for https://api.artic.edu/api/v1/artworks/search
-    met search failed 'Venetian lagoon landscape painting Turner': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'Torcello basilica Byzantine mosaic': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Torcello basilica Byzantine mosaic': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venice wooden pilings foundation engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venice wooden pilings foundation engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'sea salt harvest medieval engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'sea salt harvest medieval engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'early medieval boat Venetian lagoon': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'early medieval boat Venetian lagoon': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Malamocco Venice map historical': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Malamocco Venice map historical': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Carolingian coin silver denier': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Carolingian coin silver denier': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Byzantine gold solidus coin': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Byzantine gold solidus coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'early Venetian settlement illustration': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'early Venetian settlement illustration': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Rialto island early plan Venice': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Rialto island early plan Venice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Varna necropolis gold artifacts': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'Varna necropolis gold artifacts': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'ancient gold beads chalcolithic': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient gold beads chalcolithic': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'native gold nugget in quartz specimen': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'native gold nugget in quartz specimen': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold leaf Egyptian antiquity': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold leaf Egyptian antiquity': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient metallurgical furnace engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient metallurgical furnace engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold foil ornament prehistoric': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold foil ornament prehistoric': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Mesopotamian gold dagger Royal Cemetery Ur': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Mesopotamian gold dagger Royal Cemetery Ur': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Sumerian gold headdress Queen Puabi': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sumerian gold headdress Queen Puabi': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient gold smelting tomb fresco': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient gold smelting tomb fresco': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'bullion bars stacked quiet light': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'bullion bars stacked quiet light': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
@@ -99,52 +109,25 @@ You can now load the package via spacy.load('en_core_web_sm')
     met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian lagoon landscape painting Turner': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian lagoon landscape painting Turner': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Torcello basilica Byzantine mosaic': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Torcello basilica Byzantine mosaic': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venice wooden pilings foundation engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venice wooden pilings foundation engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'sea salt harvest medieval engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'sea salt harvest medieval engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'early medieval boat Venetian lagoon': 403 for https://api.artic.edu/api/v1/artworks/search
-    met search failed 'early medieval boat Venetian lagoon': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'Malamocco Venice map historical': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Malamocco Venice map historical': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Carolingian coin silver denier': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Carolingian coin silver denier': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Byzantine gold solidus coin': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'early Venetian settlement illustration': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'early Venetian settlement illustration': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Rialto island early plan Venice': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Rialto island early plan Venice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-   chapter 1: 24 images, 0 clips
-    aic search failed 'salt warehouse Venice Dorsoduro painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'salt warehouse Venice Dorsoduro painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Po river barge transport historical engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Po river barge transport historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval merchant scales weighing salt': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval merchant scales weighing salt': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian customs house Punta della Dogana': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian customs house Punta della Dogana': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Padua medieval town gate engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Padua medieval town gate engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval salt pans Dalmatia': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval salt pans Dalmatia': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian ledger manuscript page': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian ledger manuscript page': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Adige river Verona historical painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Adige river Verona historical painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval river toll station woodcut': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval river toll station woodcut': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Grand Canal Venice Guardi painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'Varna necropolis gold artifacts': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Varna necropolis gold artifacts': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient gold beads chalcolithic': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient gold beads chalcolithic': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'native gold nugget in quartz specimen': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'native gold nugget in quartz specimen': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold leaf Egyptian antiquity': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'ancient metallurgical furnace engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient metallurgical furnace engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold foil ornament prehistoric': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold foil ornament prehistoric': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Mesopotamian gold dagger Royal Cemetery Ur': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Mesopotamian gold dagger Royal Cemetery Ur': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Sumerian gold headdress Queen Puabi': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sumerian gold headdress Queen Puabi': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient gold smelting tomb fresco': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient gold smelting tomb fresco': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'bullion bars stacked quiet light': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'bullion bars stacked quiet light': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
@@ -152,186 +135,33 @@ You can now load the package via spacy.load('en_core_web_sm')
     aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'salt warehouse Venice Dorsoduro painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'salt warehouse Venice Dorsoduro painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Po river barge transport historical engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Po river barge transport historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval merchant scales weighing salt': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval merchant scales weighing salt': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian customs house Punta della Dogana': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian customs house Punta della Dogana': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Padua medieval town gate engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Padua medieval town gate engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval salt pans Dalmatia': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval salt pans Dalmatia': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian ledger manuscript page': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian ledger manuscript page': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Adige river Verona historical painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Adige river Verona historical painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval river toll station woodcut': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval river toll station woodcut': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Grand Canal Venice Guardi painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-   chapter 2: 25 images, 0 clips
-    aic search failed 'Venetian gold ducat Doge Giovanni Dandolo': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian gold ducat Doge Giovanni Dandolo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Zecca mint Venice facade Jacopo Sansovino': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Zecca mint Venice facade Jacopo Sansovino': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Florentine gold florin coin': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Florentine gold florin coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold assaying scale Renaissance engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold assaying scale Renaissance engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'coin coining press minting historical woodcut': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'coin coining press minting historical woodcut': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian silver grosso coin Doge Pietro Ziani': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian silver grosso coin Doge Pietro Ziani': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Saint Mark lion symbol Venetian relief': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Saint Mark lion symbol Venetian relief': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Constantinople bazaar merchant coin exchange': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Constantinople bazaar merchant coin exchange': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Renaissance goldsmith workshop painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'gold bullion ingots archival museum': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold bullion ingots archival museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': 403 for https://api.artic.edu/api/v1/artworks/search
-    met search failed 'merchant painting': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian gold ducat Doge Giovanni Dandolo': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian gold ducat Doge Giovanni Dandolo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Zecca mint Venice facade Jacopo Sansovino': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Zecca mint Venice facade Jacopo Sansovino': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Florentine gold florin coin': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Florentine gold florin coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold assaying scale Renaissance engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold assaying scale Renaissance engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'coin coining press minting historical woodcut': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'coin coining press minting historical woodcut': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian silver grosso coin Doge Pietro Ziani': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian silver grosso coin Doge Pietro Ziani': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Saint Mark lion symbol Venetian relief': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Saint Mark lion symbol Venetian relief': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Constantinople bazaar merchant coin exchange': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Constantinople bazaar merchant coin exchange': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Renaissance goldsmith workshop painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'gold bullion ingots archival museum': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold bullion ingots archival museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-   chapter 3: 23 images, 1 clips
-    aic search failed 'Campo San Giacomo di Rialto painting Canaletto': 403 for https://api.artic.edu/api/v1/artworks/search
-    met search failed 'Campo San Giacomo di Rialto painting Canaletto': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'Renaissance moneychanger desk painting Quentin Matsys': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Renaissance moneychanger desk painting Quentin Matsys': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval notary ledger record book': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval notary ledger record book': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian merchant writing desk engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian merchant writing desk engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Rialto bridge early wooden version Carpaccio': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Rialto bridge early wooden version Carpaccio': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'quill pen and inkwell antique museum': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'quill pen and inkwell antique museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Italian merchant counting money Marinus van Reymerswale': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Italian merchant counting money Marinus van Reymerswale': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venice Rialto market square painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venice Rialto market square painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'parchment banking contract Latin script': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'parchment banking contract Latin script': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'ancient bronze counting tokens jetons': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'ancient bronze counting tokens jetons': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Campo San Giacomo di Rialto painting Canaletto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Campo San Giacomo di Rialto painting Canaletto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Renaissance moneychanger desk painting Quentin Matsys': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Renaissance moneychanger desk painting Quentin Matsys': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval notary ledger record book': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval notary ledger record book': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian merchant writing desk engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian merchant writing desk engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Rialto bridge early wooden version Carpaccio': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Rialto bridge early wooden version Carpaccio': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'quill pen and inkwell antique museum': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'quill pen and inkwell antique museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Italian merchant counting money Marinus van Reymerswale': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Italian merchant counting money Marinus van Reymerswale': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venice Rialto market square painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venice Rialto market square painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'parchment banking contract Latin script': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'parchment banking contract Latin script': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'ancient bronze counting tokens jetons': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'ancient bronze counting tokens jetons': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-   chapter 4: 26 images, 0 clips
-    aic search failed 'Venice Arsenal entrance gate painting Canaletto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venice Arsenal entrance gate painting Canaletto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian galley construction drawing Renaissance': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian galley construction drawing Renaissance': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Arsenale di Venezia basin historical print': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Arsenale di Venezia basin historical print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval ropewalk Corderie Venice Arsenal': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval ropewalk Corderie Venice Arsenal': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'galley oars rowing bench plan historical': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'galley oars rowing bench plan historical': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Montello forest Venice timber reserve map': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Montello forest Venice timber reserve map': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'shipwrights working drydock woodcut': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'shipwrights working drydock woodcut': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian war galley sailing model': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian war galley sailing model': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'bronze cannon foundry Renaissance engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'bronze cannon foundry Renaissance engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'ship fittings warehouse historical catalog': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'ship fittings warehouse historical catalog': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+   chapter 1: 13 images, 0 clips
+    aic search failed 'Egyptian gold funerary mask Tutankhamun': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Egyptian gold funerary mask Tutankhamun': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'tomb of Tutankhamun gold coffin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'tomb of Tutankhamun gold coffin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Nubian gold mine ancient papyrus map': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Nubian gold mine ancient papyrus map': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Amarna letter clay tablet British Museum': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Amarna letter clay tablet British Museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Egyptian gold pectoral jewelry Middle Kingdom': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Egyptian gold pectoral jewelry Middle Kingdom': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'tomb wall painting gold weighers Egypt': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'tomb wall painting gold weighers Egypt': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'statue of Osiris gold inlaid bronze': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'statue of Osiris gold inlaid bronze': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Egyptian gold signet ring': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Egyptian gold signet ring': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Hathor gold pendant Egyptian museum': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Hathor gold pendant Egyptian museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient Egyptian gold collar Neferuptah': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient Egyptian gold collar Neferuptah': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
@@ -348,55 +178,55 @@ You can now load the package via spacy.load('en_core_web_sm')
     met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'money changer': 403 for https://api.artic.edu/api/v1/artworks/search
     met search failed 'money changer': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'Venice Arsenal entrance gate painting Canaletto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venice Arsenal entrance gate painting Canaletto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian galley construction drawing Renaissance': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian galley construction drawing Renaissance': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Arsenale di Venezia basin historical print': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Arsenale di Venezia basin historical print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval ropewalk Corderie Venice Arsenal': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval ropewalk Corderie Venice Arsenal': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'galley oars rowing bench plan historical': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'galley oars rowing bench plan historical': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Montello forest Venice timber reserve map': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Montello forest Venice timber reserve map': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'shipwrights working drydock woodcut': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'shipwrights working drydock woodcut': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian war galley sailing model': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian war galley sailing model': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'bronze cannon foundry Renaissance engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'bronze cannon foundry Renaissance engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'ship fittings warehouse historical catalog': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'ship fittings warehouse historical catalog': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Egyptian gold funerary mask Tutankhamun': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Egyptian gold funerary mask Tutankhamun': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'tomb of Tutankhamun gold coffin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'tomb of Tutankhamun gold coffin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Nubian gold mine ancient papyrus map': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Nubian gold mine ancient papyrus map': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Amarna letter clay tablet British Museum': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Amarna letter clay tablet British Museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Egyptian gold pectoral jewelry Middle Kingdom': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Egyptian gold pectoral jewelry Middle Kingdom': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'tomb wall painting gold weighers Egypt': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'tomb wall painting gold weighers Egypt': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'statue of Osiris gold inlaid bronze': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'statue of Osiris gold inlaid bronze': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Egyptian gold signet ring': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'Hathor gold pendant Egyptian museum': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Hathor gold pendant Egyptian museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient Egyptian gold collar Neferuptah': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient Egyptian gold collar Neferuptah': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-   chapter 5: 24 images, 0 clips
-    aic search failed 'merchant ships Venetian harbor painting Carpaccio': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'merchant ships Venetian harbor painting Carpaccio': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Doges Palace Senate council chamber painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Doges Palace Senate council chamber painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval sea chart portolan chart Mediterranean': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval sea chart portolan chart Mediterranean': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian trading galley profile architectural plan': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian trading galley profile architectural plan': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'harbor of Alexandria historical engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'harbor of Alexandria historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Bruges medieval canal warehouse painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Bruges medieval canal warehouse painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Black Sea Trebizond trading post map': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Black Sea Trebizond trading post map': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'astrolabe navigation instrument brass antique': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'astrolabe navigation instrument brass antique': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'cargo manifest maritime document Venice': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'cargo manifest maritime document Venice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'San Marco basin crowded with ships Guardi': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'San Marco basin crowded with ships Guardi': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+   chapter 2: 24 images, 0 clips
+    aic search failed 'Lydian electrum trite lion head coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Lydian electrum trite lion head coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Croesus gold stater coin Lydia': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Croesus gold stater coin Lydia': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Sardis ruins Pactolus river valley': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sardis ruins Pactolus river valley': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient Greek touchstone assaying stone': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient Greek touchstone assaying stone': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Persian gold daric archer coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Persian gold daric archer coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Archaic Greek silver didrachm': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Archaic Greek silver didrachm': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient bazaar merchant weighing coins engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient bazaar merchant weighing coins engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Lydian coin dies archaeological artifact': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Lydian coin dies archaeological artifact': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ruins of the gymnasium at Sardis': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ruins of the gymnasium at Sardis': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Greek merchant ship vase painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Greek merchant ship vase painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
@@ -413,26 +243,220 @@ You can now load the package via spacy.load('en_core_web_sm')
     met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'merchant ships Venetian harbor painting Carpaccio': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'merchant ships Venetian harbor painting Carpaccio': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Doges Palace Senate council chamber painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Doges Palace Senate council chamber painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval sea chart portolan chart Mediterranean': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval sea chart portolan chart Mediterranean': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian trading galley profile architectural plan': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian trading galley profile architectural plan': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'harbor of Alexandria historical engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'harbor of Alexandria historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Bruges medieval canal warehouse painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Bruges medieval canal warehouse painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Black Sea Trebizond trading post map': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Black Sea Trebizond trading post map': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'astrolabe navigation instrument brass antique': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'astrolabe navigation instrument brass antique': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'cargo manifest maritime document Venice': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'cargo manifest maritime document Venice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'San Marco basin crowded with ships Guardi': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'San Marco basin crowded with ships Guardi': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Lydian electrum trite lion head coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Lydian electrum trite lion head coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Croesus gold stater coin Lydia': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Croesus gold stater coin Lydia': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Sardis ruins Pactolus river valley': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sardis ruins Pactolus river valley': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient Greek touchstone assaying stone': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient Greek touchstone assaying stone': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Persian gold daric archer coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Persian gold daric archer coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Archaic Greek silver didrachm': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Archaic Greek silver didrachm': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient bazaar merchant weighing coins engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient bazaar merchant weighing coins engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Lydian coin dies archaeological artifact': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Lydian coin dies archaeological artifact': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ruins of the gymnasium at Sardis': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ruins of the gymnasium at Sardis': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Greek merchant ship vase painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Greek merchant ship vase painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 3: 23 images, 0 clips
+    aic search failed 'Roman gold aureus Augustus portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman gold aureus Augustus portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Julius Caesar gold coin elephant': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Julius Caesar gold coin elephant': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman gold solidus Constantine the Great': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman gold solidus Constantine the Great': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Byzantine gold histamenon coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Byzantine gold histamenon coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman silver denarius debased coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman silver denarius debased coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman coin hoard unearthed amphora': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman coin hoard unearthed amphora': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman forum ruins sunset painting': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'Roman forum ruins sunset painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman scale balance bronze museum': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman scale balance bronze museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'mosaic of Roman merchant harbor Ostia': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'mosaic of Roman merchant harbor Ostia': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'engraving Roman treasury temple of Saturn': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'engraving Roman treasury temple of Saturn': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman gold aureus Augustus portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman gold aureus Augustus portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Julius Caesar gold coin elephant': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Julius Caesar gold coin elephant': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman gold solidus Constantine the Great': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman gold solidus Constantine the Great': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Byzantine gold histamenon coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Byzantine gold histamenon coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman silver denarius debased coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman silver denarius debased coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman coin hoard unearthed amphora': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman coin hoard unearthed amphora': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman forum ruins sunset painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman forum ruins sunset painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Roman scale balance bronze museum': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Roman scale balance bronze museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'mosaic of Roman merchant harbor Ostia': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'mosaic of Roman merchant harbor Ostia': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'engraving Roman treasury temple of Saturn': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'engraving Roman treasury temple of Saturn': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 4: 27 images, 0 clips
+    aic search failed 'Florence gold florin coin lily motif': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Florence gold florin coin lily motif': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Venetian gold ducat doge St Mark': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Venetian gold ducat doge St Mark': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Giotto fresco medieval Florence moneychanger': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Giotto fresco medieval Florence moneychanger': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Piazza della Signoria Florence historical painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Piazza della Signoria Florence historical painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Venetian galley ship painting archival': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Venetian galley ship painting archival': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'medieval mint workshop woodcut engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'medieval mint workshop woodcut engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Venice Rialto bridge historical painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'portrait of a Florentine merchant 15th century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'portrait of a Florentine merchant 15th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'medieval merchant counting coins painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'medieval merchant counting coins painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Italian bank ledger manuscript page 14th century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Italian bank ledger manuscript page 14th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Florence gold florin coin lily motif': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Florence gold florin coin lily motif': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Venetian gold ducat doge St Mark': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Venetian gold ducat doge St Mark': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Giotto fresco medieval Florence moneychanger': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Giotto fresco medieval Florence moneychanger': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Piazza della Signoria Florence historical painting': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'Piazza della Signoria Florence historical painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Venetian galley ship painting archival': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Venetian galley ship painting archival': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'medieval mint workshop woodcut engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'medieval mint workshop woodcut engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Venice Rialto bridge historical painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Venice Rialto bridge historical painting': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'portrait of a Florentine merchant 15th century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'portrait of a Florentine merchant 15th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'medieval merchant counting coins painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'medieval merchant counting coins painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Italian bank ledger manuscript page 14th century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Italian bank ledger manuscript page 14th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 5: 27 images, 0 clips
+    aic search failed 'Catalan Atlas 1375 Mansa Musa illustration': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Catalan Atlas 1375 Mansa Musa illustration': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Timbuktu mud mosque Sankore historical photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Timbuktu mud mosque Sankore historical photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'trans-Saharan camel caravan vintage photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'trans-Saharan camel caravan vintage photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient African gold bead jewelry Mali': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient African gold bead jewelry Mali': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Islamic dinar gold coin medieval': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Islamic dinar gold coin medieval': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Cairo citadel historical engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Cairo citadel historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'map of medieval African trade routes': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'map of medieval African trade routes': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'West African gold weight brass Ashanti': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'West African gold weight brass Ashanti': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'caravan arriving at oasis painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'caravan arriving at oasis painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold dust scale traditional African': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold dust scale traditional African': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Catalan Atlas 1375 Mansa Musa illustration': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Catalan Atlas 1375 Mansa Musa illustration': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Timbuktu mud mosque Sankore historical photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Timbuktu mud mosque Sankore historical photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'trans-Saharan camel caravan vintage photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'trans-Saharan camel caravan vintage photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient African gold bead jewelry Mali': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient African gold bead jewelry Mali': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Islamic dinar gold coin medieval': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Islamic dinar gold coin medieval': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Cairo citadel historical engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Cairo citadel historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'map of medieval African trade routes': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'map of medieval African trade routes': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'West African gold weight brass Ashanti': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'West African gold weight brass Ashanti': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'caravan arriving at oasis painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'caravan arriving at oasis painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold dust scale traditional African': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold dust scale traditional African': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
@@ -442,217 +466,26 @@ You can now load the package via spacy.load('en_core_web_sm')
     aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
    chapter 6: 24 images, 0 clips
-    aic search failed 'Venetian merchant portrait Titian': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian merchant portrait Titian': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval Italian legal contract seal': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval Italian legal contract seal': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'shipwreck stormy sea painting Renaissance': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'shipwreck stormy sea painting Renaissance': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'young merchant counting coins painting Lotto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'young merchant counting coins painting Lotto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian family patron painting Bellini': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian family patron painting Bellini': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'quayside bill of lading parchment Venice': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'quayside bill of lading parchment Venice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'marine compass Renaissance brass museum': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'marine compass Renaissance brass museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Byzantine market trading scene illumination': 403 for https://api.artic.edu/api/v1/artworks/search
-    met search failed 'Byzantine market trading scene illumination': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'Venetian patrician in red robes portrait Tintoretto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian patrician in red robes portrait Tintoretto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'merchant accounting books 15th century': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'merchant accounting books 15th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian merchant portrait Titian': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'medieval Italian legal contract seal': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval Italian legal contract seal': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'shipwreck stormy sea painting Renaissance': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'shipwreck stormy sea painting Renaissance': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'young merchant counting coins painting Lotto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'young merchant counting coins painting Lotto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian family patron painting Bellini': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian family patron painting Bellini': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'quayside bill of lading parchment Venice': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'quayside bill of lading parchment Venice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'marine compass Renaissance brass museum': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'marine compass Renaissance brass museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Byzantine market trading scene illumination': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Byzantine market trading scene illumination': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian patrician in red robes portrait Tintoretto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian patrician in red robes portrait Tintoretto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'merchant accounting books 15th century': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'merchant accounting books 15th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-   chapter 7: 27 images, 0 clips
-    aic search failed 'War of Chioggia naval battle historical print': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'War of Chioggia naval battle historical print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian tax register catasto manuscript': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian tax register catasto manuscript': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval public bond certificate Venice': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval public bond certificate Venice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Piazza San Marco looking towards basin painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Piazza San Marco looking towards basin painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'customs ledger Dogana da Mar Venice': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'customs ledger Dogana da Mar Venice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval city council debate engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval city council debate engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold florin and silver grosso coins pile': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold florin and silver grosso coins pile': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian magistrate counting tax coins': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian magistrate counting tax coins': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'interior of Doge Palace council room': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'interior of Doge Palace council room': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'treasury chests iron bound Renaissance': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'treasury chests iron bound Renaissance': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'War of Chioggia naval battle historical print': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'War of Chioggia naval battle historical print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian tax register catasto manuscript': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian tax register catasto manuscript': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval public bond certificate Venice': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval public bond certificate Venice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Piazza San Marco looking towards basin painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Piazza San Marco looking towards basin painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'customs ledger Dogana da Mar Venice': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'customs ledger Dogana da Mar Venice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'medieval city council debate engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'medieval city council debate engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold florin and silver grosso coins pile': 403 for https://api.artic.edu/api/v1/artworks/search
-    met search failed 'gold florin and silver grosso coins pile': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'Venetian magistrate counting tax coins': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian magistrate counting tax coins': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'interior of Doge Palace council room': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'interior of Doge Palace council room': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'treasury chests iron bound Renaissance': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'treasury chests iron bound Renaissance': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-   chapter 8: 26 images, 0 clips
-    aic search failed 'portrait of Luca Pacioli painting Jacopo de Barbari': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'portrait of Luca Pacioli painting Jacopo de Barbari': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'double entry bookkeeping ledger page 1490s': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'double entry bookkeeping ledger page 1490s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Aldus Manutius printing press engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Aldus Manutius printing press engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Leonardo da Vinci geometric drawings polyhedra': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Leonardo da Vinci geometric drawings polyhedra': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Summa de arithmetica title page woodcut 1494': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Summa de arithmetica title page woodcut 1494': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Renaissance scholar at reading desk painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Renaissance scholar at reading desk painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'abacus and calculating table woodcut': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'abacus and calculating table woodcut': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'early printed book open Venice 15th century': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'early printed book open Venice 15th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'inkwell quill sand shaker museum tools': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'inkwell quill sand shaker museum tools': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian print shop interior engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian print shop interior engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'portrait of Luca Pacioli painting Jacopo de Barbari': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'double entry bookkeeping ledger page 1490s': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'double entry bookkeeping ledger page 1490s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Aldus Manutius printing press engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Aldus Manutius printing press engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Leonardo da Vinci geometric drawings polyhedra': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Leonardo da Vinci geometric drawings polyhedra': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Summa de arithmetica title page woodcut 1494': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Summa de arithmetica title page woodcut 1494': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Renaissance scholar at reading desk painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Renaissance scholar at reading desk painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'abacus and calculating table woodcut': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'abacus and calculating table woodcut': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'early printed book open Venice 15th century': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'early printed book open Venice 15th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'inkwell quill sand shaker museum tools': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'inkwell quill sand shaker museum tools': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian print shop interior engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian print shop interior engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-   chapter 9: 25 images, 0 clips
-    aic search failed 'Fondaco dei Tedeschi Grand Canal painting Canaletto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Fondaco dei Tedeschi Grand Canal painting Canaletto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Fondaco dei Turchi Venice historical print': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Fondaco dei Turchi Venice historical print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venice Jewish Ghetto bridge canal painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venice Jewish Ghetto bridge canal painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Murano glass goblet Renaissance antique': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Murano glass goblet Renaissance antique': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'spice merchant stall medieval illumination': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'spice merchant stall medieval illumination': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'German merchant portrait Hans Holbein': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'Ottoman carpet painting Venetian interior Lotto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Ottoman carpet painting Venetian interior Lotto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'pepper and cinnamon spice still life antique': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'pepper and cinnamon spice still life antique': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian Grand Canal trading boats Bellini': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian Grand Canal trading boats Bellini': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'bale of raw silk medieval textile': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'bale of raw silk medieval textile': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Inca gold ceremonial beaker kero': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Inca gold ceremonial beaker kero': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'pre-Columbian gold pectoral ornament Calima': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'pre-Columbian gold pectoral ornament Calima': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Spanish gold doubloon eight escudos coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Spanish gold doubloon eight escudos coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'engraving of Potosi silver mountain 16th century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'engraving of Potosi silver mountain 16th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Spanish galleon at sea oil painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Spanish galleon at sea oil painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Torre del Oro Seville historical print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Torre del Oro Seville historical print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Cajamarca Inca architecture Peru': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Cajamarca Inca architecture Peru': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'sixteenth century map of the West Indies': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'sixteenth century map of the West Indies': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'treasure chest open with gold coins engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'treasure chest open with gold coins engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Casa de Contratacion Seville archive painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Casa de Contratacion Seville archive painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
@@ -669,25 +502,25 @@ You can now load the package via spacy.load('en_core_web_sm')
     met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Fondaco dei Tedeschi Grand Canal painting Canaletto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Fondaco dei Tedeschi Grand Canal painting Canaletto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Fondaco dei Turchi Venice historical print': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Fondaco dei Turchi Venice historical print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venice Jewish Ghetto bridge canal painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venice Jewish Ghetto bridge canal painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Murano glass goblet Renaissance antique': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Murano glass goblet Renaissance antique': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'spice merchant stall medieval illumination': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'spice merchant stall medieval illumination': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'German merchant portrait Hans Holbein': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'Ottoman carpet painting Venetian interior Lotto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Ottoman carpet painting Venetian interior Lotto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'pepper and cinnamon spice still life antique': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'pepper and cinnamon spice still life antique': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian Grand Canal trading boats Bellini': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian Grand Canal trading boats Bellini': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'bale of raw silk medieval textile': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'bale of raw silk medieval textile': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Inca gold ceremonial beaker kero': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Inca gold ceremonial beaker kero': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'pre-Columbian gold pectoral ornament Calima': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'pre-Columbian gold pectoral ornament Calima': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Spanish gold doubloon eight escudos coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Spanish gold doubloon eight escudos coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'engraving of Potosi silver mountain 16th century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'engraving of Potosi silver mountain 16th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Spanish galleon at sea oil painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Spanish galleon at sea oil painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Torre del Oro Seville historical print': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'Cajamarca Inca architecture Peru': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Cajamarca Inca architecture Peru': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'sixteenth century map of the West Indies': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'sixteenth century map of the West Indies': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'treasure chest open with gold coins engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'treasure chest open with gold coins engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Casa de Contratacion Seville archive painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Casa de Contratacion Seville archive painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
@@ -695,27 +528,28 @@ You can now load the package via spacy.load('en_core_web_sm')
     aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-   chapter 10: 29 images, 0 clips
-    aic search failed 'Vasco da Gama portrait historical engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Vasco da Gama portrait historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'map of Cape of Good Hope nautical chart': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'map of Cape of Good Hope nautical chart': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'League of Cambrai battle historical engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'League of Cambrai battle historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Potosi silver mine Cerro Rico print 16th century': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Potosi silver mine Cerro Rico print 16th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'port of Lisbon 16th century print': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'port of Lisbon 16th century print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian silk damask fabric Renaissance': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian silk damask fabric Renaissance': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Antwerp harbor merchant ships painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Antwerp harbor merchant ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian villa mainland Palladio architecture': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian villa mainland Palladio architecture': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'sixteenth century world map Ortelius': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'sixteenth century world map Ortelius': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian bronze ducat coin degraded period': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian bronze ducat coin degraded period': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 7: 27 images, 0 clips
+    aic search failed 'portrait of Sir Isaac Newton Godfrey Kneller': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'portrait of Sir Isaac Newton Godfrey Kneller': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Tower of London Royal Mint historical engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Tower of London Royal Mint historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'British gold guinea coin King George I': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'British gold guinea coin King George I': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century coin scale balance': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century coin scale balance': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Royal Mint screw press coin machine print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Royal Mint screw press coin machine print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'engraving of 18th century London docks': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'engraving of 18th century London docks': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England historical drawing 1700s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England historical drawing 1700s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Newton handwriting notebook mint calculations': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Newton handwriting notebook mint calculations': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old silver shilling worn clipped coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old silver shilling worn clipped coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'portrait of 18th century British banker': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'portrait of 18th century British banker': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
@@ -732,55 +566,52 @@ You can now load the package via spacy.load('en_core_web_sm')
     met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Vasco da Gama portrait historical engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Vasco da Gama portrait historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'map of Cape of Good Hope nautical chart': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'map of Cape of Good Hope nautical chart': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'League of Cambrai battle historical engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'League of Cambrai battle historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Potosi silver mine Cerro Rico print 16th century': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Potosi silver mine Cerro Rico print 16th century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'port of Lisbon 16th century print': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'port of Lisbon 16th century print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian silk damask fabric Renaissance': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian silk damask fabric Renaissance': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Antwerp harbor merchant ships painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Antwerp harbor merchant ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian villa mainland Palladio architecture': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian villa mainland Palladio architecture': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'sixteenth century world map Ortelius': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'sixteenth century world map Ortelius': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian bronze ducat coin degraded period': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian bronze ducat coin degraded period': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'portrait of Sir Isaac Newton Godfrey Kneller': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'Tower of London Royal Mint historical engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Tower of London Royal Mint historical engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'British gold guinea coin King George I': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'British gold guinea coin King George I': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century coin scale balance': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century coin scale balance': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Royal Mint screw press coin machine print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Royal Mint screw press coin machine print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'engraving of 18th century London docks': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'engraving of 18th century London docks': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England historical drawing 1700s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England historical drawing 1700s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Newton handwriting notebook mint calculations': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Newton handwriting notebook mint calculations': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old silver shilling worn clipped coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old silver shilling worn clipped coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'portrait of 18th century British banker': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'portrait of 18th century British banker': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': 403 for https://api.artic.edu/api/v1/artworks/search
     aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': 403 for https://api.artic.edu/api/v1/artworks/search
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-   chapter 11: 25 images, 0 clips
-    aic search failed 'Banco del Giro Venice historical document': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Banco del Giro Venice historical document': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'Bank of Amsterdam exchange room painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Bank of Amsterdam exchange room painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Bank of England early building engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Bank of England early building engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Napoleon entering Venice 1797 print': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Napoleon entering Venice 1797 print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Piazza San Marco twilight Bellini': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Piazza San Marco twilight Bellini': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian gold ducat macro photography': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian gold ducat macro photography': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Grand Canal Venice sunset painting Turner': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Grand Canal Venice sunset painting Turner': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'modern bank trading terminal floor abstract': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'modern bank trading terminal floor abstract': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Rialto bridge misty evening painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Rialto bridge misty evening painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venice lagoon water petrified wood piling': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venice lagoon water petrified wood piling': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+   chapter 8: 28 images, 0 clips
+    aic search failed 'Sutters Mill California 1850 daguerreotype': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sutters Mill California 1850 daguerreotype': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'California gold rush miners panning photo 1850s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'California gold rush miners panning photo 1850s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Ballarat gold fields Australia vintage photo 1850s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Ballarat gold fields Australia vintage photo 1850s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Chilkoot pass gold prospectors Klondike photo 1898': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Chilkoot pass gold prospectors Klondike photo 1898': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold dredge wooden historic photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold dredge wooden historic photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'prospector log cabin gold country archival photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'prospector log cabin gold country archival photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold dust balance scale miners antique': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold dust balance scale miners antique': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'hydraulic mining California landscape historic photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'hydraulic mining California landscape historic photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'steamboat Yukon river gold rush photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'steamboat Yukon river gold rush photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'early San Francisco harbor filled with abandoned ships': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'early San Francisco harbor filled with abandoned ships': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
@@ -797,26 +628,26 @@ You can now load the package via spacy.load('en_core_web_sm')
     met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Banco del Giro Venice historical document': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Banco del Giro Venice historical document': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Bank of Amsterdam exchange room painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Bank of Amsterdam exchange room painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Bank of England early building engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Bank of England early building engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Napoleon entering Venice 1797 print': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Napoleon entering Venice 1797 print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Piazza San Marco twilight Bellini': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Piazza San Marco twilight Bellini': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian gold ducat macro photography': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian gold ducat macro photography': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Grand Canal Venice sunset painting Turner': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Grand Canal Venice sunset painting Turner': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'modern bank trading terminal floor abstract': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'modern bank trading terminal floor abstract': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Rialto bridge misty evening painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Rialto bridge misty evening painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venice lagoon water petrified wood piling': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venice lagoon water petrified wood piling': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Sutters Mill California 1850 daguerreotype': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sutters Mill California 1850 daguerreotype': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'California gold rush miners panning photo 1850s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'California gold rush miners panning photo 1850s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Ballarat gold fields Australia vintage photo 1850s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Ballarat gold fields Australia vintage photo 1850s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Chilkoot pass gold prospectors Klondike photo 1898': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Chilkoot pass gold prospectors Klondike photo 1898': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold dredge wooden historic photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold dredge wooden historic photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'prospector log cabin gold country archival photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'prospector log cabin gold country archival photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold dust balance scale miners antique': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold dust balance scale miners antique': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'hydraulic mining California landscape historic photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'hydraulic mining California landscape historic photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'steamboat Yukon river gold rush photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'steamboat Yukon river gold rush photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'early San Francisco harbor filled with abandoned ships': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'early San Francisco harbor filled with abandoned ships': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
@@ -825,98 +656,298 @@ You can now load the package via spacy.load('en_core_web_sm')
     aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-   chapter 12: 24 images, 1 clips
+   chapter 9: 24 images, 0 clips
+    aic search failed 'Bank of England threadneedle street 1890s photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England threadneedle street 1890s photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'German gold 20 mark coin Wilhelm I': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'German gold 20 mark coin Wilhelm I': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'sovereign gold coin Queen Victoria portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'sovereign gold coin Queen Victoria portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'City of London financial district horse carriages photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'City of London financial district horse carriages photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Wall Street Sub-Treasury building 1900 photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Wall Street Sub-Treasury building 1900 photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'William Jennings Bryan Cross of Gold political cartoon': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'William Jennings Bryan Cross of Gold political cartoon': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'bank vault heavy iron door open vintage photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'bank vault heavy iron door open vintage photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold bullion shipment armored wagon historic photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold bullion shipment armored wagon historic photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Paris Bourse stock exchange late 19th century photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Paris Bourse stock exchange late 19th century photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'steam train carrying bank bullion archival print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'steam train carrying bank bullion archival print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England threadneedle street 1890s photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England threadneedle street 1890s photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'German gold 20 mark coin Wilhelm I': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'German gold 20 mark coin Wilhelm I': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'sovereign gold coin Queen Victoria portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'sovereign gold coin Queen Victoria portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'City of London financial district horse carriages photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'City of London financial district horse carriages photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Wall Street Sub-Treasury building 1900 photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Wall Street Sub-Treasury building 1900 photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'William Jennings Bryan Cross of Gold political cartoon': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'William Jennings Bryan Cross of Gold political cartoon': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'bank vault heavy iron door open vintage photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'bank vault heavy iron door open vintage photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold bullion shipment armored wagon historic photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold bullion shipment armored wagon historic photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Paris Bourse stock exchange late 19th century photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Paris Bourse stock exchange late 19th century photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'steam train carrying bank bullion archival print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'steam train carrying bank bullion archival print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 10: 25 images, 0 clips
+    aic search failed 'Bretton Woods conference Mount Washington hotel 1944': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bretton Woods conference Mount Washington hotel 1944': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'John Maynard Keynes and Harry Dexter White photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'John Maynard Keynes and Harry Dexter White photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Fort Knox gold depository vintage photograph 1940s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Fort Knox gold depository vintage photograph 1940s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Richard Nixon addressing nation television 1971': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Richard Nixon addressing nation television 1971': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold bars London bullion vault black and white photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold bars London bullion vault black and white photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of France gold vault historical photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of France gold vault historical photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'newspaper front page Nixon closes gold window 1971': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'newspaper front page Nixon closes gold window 1971': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'US Treasury department building 1970s photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'US Treasury department building 1970s photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Federal Reserve Bank of New York vault photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Federal Reserve Bank of New York vault photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'vintage foreign exchange trader desk 1970s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'vintage foreign exchange trader desk 1970s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bretton Woods conference Mount Washington hotel 1944': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bretton Woods conference Mount Washington hotel 1944': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'John Maynard Keynes and Harry Dexter White photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'John Maynard Keynes and Harry Dexter White photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Fort Knox gold depository vintage photograph 1940s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Fort Knox gold depository vintage photograph 1940s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Richard Nixon addressing nation television 1971': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Richard Nixon addressing nation television 1971': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold bars London bullion vault black and white photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold bars London bullion vault black and white photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of France gold vault historical photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of France gold vault historical photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'newspaper front page Nixon closes gold window 1971': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'newspaper front page Nixon closes gold window 1971': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'US Treasury department building 1970s photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'US Treasury department building 1970s photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Federal Reserve Bank of New York vault photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Federal Reserve Bank of New York vault photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'vintage foreign exchange trader desk 1970s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'vintage foreign exchange trader desk 1970s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 11: 26 images, 1 clips
+    aic search failed 'Federal Reserve New York gold vault scales photo': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'Federal Reserve New York gold vault scales photo': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'Bank of England underground bullion vault quiet light': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England underground bullion vault quiet light': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold jewelry market bazaar India wedding necklace': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold jewelry market bazaar India wedding necklace': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Shanghai gold exchange trading floor photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Shanghai gold exchange trading floor photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'modern gold kilo bar 9999 purity stamp': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'modern gold kilo bar 9999 purity stamp': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'overhead shot stacks of gold ingots vault': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'overhead shot stacks of gold ingots vault': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'touching gold bar display museum visitor': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'touching gold bar display museum visitor': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'electronic trading screens financial district evening': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'electronic trading screens financial district evening': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'cast gold bar cooling in mold close-up': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'cast gold bar cooling in mold close-up': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'empty quiet bank vault hallway evening': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'empty quiet bank vault hallway evening': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Federal Reserve New York gold vault scales photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Federal Reserve New York gold vault scales photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England underground bullion vault quiet light': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England underground bullion vault quiet light': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold jewelry market bazaar India wedding necklace': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold jewelry market bazaar India wedding necklace': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Shanghai gold exchange trading floor photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Shanghai gold exchange trading floor photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'modern gold kilo bar 9999 purity stamp': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'modern gold kilo bar 9999 purity stamp': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'overhead shot stacks of gold ingots vault': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'overhead shot stacks of gold ingots vault': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'touching gold bar display museum visitor': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'touching gold bar display museum visitor': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'electronic trading screens financial district evening': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'electronic trading screens financial district evening': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'cast gold bar cooling in mold close-up': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'cast gold bar cooling in mold close-up': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'empty quiet bank vault hallway evening': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'empty quiet bank vault hallway evening': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+   chapter 12: 21 images, 1 clips
 [4/10] composing ambient score
 [5/10] mixing voice and score
 [6/10] rendering video
-  479 shots, 2 clips, 14 cards
-      0.0 / 86.5 min
-      1.0 / 86.5 min
-      2.0 / 86.5 min
-      3.0 / 86.5 min
-      4.0 / 86.5 min
-      5.0 / 86.5 min
-      6.0 / 86.5 min
-      7.0 / 86.5 min
-      8.0 / 86.5 min
-      9.0 / 86.5 min
-     10.0 / 86.5 min
-     11.0 / 86.5 min
-     12.0 / 86.5 min
-     13.0 / 86.5 min
-     14.0 / 86.5 min
-     15.0 / 86.5 min
-     16.0 / 86.5 min
-     17.0 / 86.5 min
-     18.0 / 86.5 min
-     19.0 / 86.5 min
-     20.0 / 86.5 min
-     21.0 / 86.5 min
-     22.0 / 86.5 min
-     23.0 / 86.5 min
-     24.0 / 86.5 min
-     25.0 / 86.5 min
-     26.0 / 86.5 min
-     27.0 / 86.5 min
-     28.0 / 86.5 min
-     29.0 / 86.5 min
-     30.0 / 86.5 min
-     31.0 / 86.5 min
-     32.0 / 86.5 min
-     33.0 / 86.5 min
-     34.0 / 86.5 min
-     35.0 / 86.5 min
-     36.0 / 86.5 min
-     37.0 / 86.5 min
-     38.0 / 86.5 min
-     39.0 / 86.5 min
-     40.0 / 86.5 min
-     41.0 / 86.5 min
-     42.0 / 86.5 min
-     43.0 / 86.5 min
-     44.0 / 86.5 min
-     45.0 / 86.5 min
-     46.0 / 86.5 min
-     47.0 / 86.5 min
-     48.0 / 86.5 min
-     49.0 / 86.5 min
-     50.0 / 86.5 min
-     51.0 / 86.5 min
-     52.0 / 86.5 min
-     53.0 / 86.5 min
-     54.0 / 86.5 min
-     55.0 / 86.5 min
-     56.0 / 86.5 min
-     57.0 / 86.5 min
-     58.0 / 86.5 min
-     59.0 / 86.5 min
-     60.0 / 86.5 min
-     61.0 / 86.5 min
-     62.0 / 86.5 min
-     63.0 / 86.5 min
-     64.0 / 86.5 min
-     65.0 / 86.5 min
-     66.0 / 86.5 min
-     67.0 / 86.5 min
-     68.0 / 86.5 min
-     69.0 / 86.5 min
-     70.0 / 86.5 min
-     71.0 / 86.5 min
-     72.0 / 86.5 min
-     73.0 / 86.5 min
-     74.0 / 86.5 min
-     75.0 / 86.5 min
-     76.0 / 86.5 min
-     77.0 / 86.5 min
-     78.0 / 86.5 min
-     79.0 / 86.5 min
-     80.0 / 86.5 min
-     81.0 / 86.5 min
-     82.0 / 86.5 min
-     83.0 / 86.5 min
-     84.0 / 86.5 min
-     85.0 / 86.5 min
-     86.0 / 86.5 min
+  510 shots, 2 clips, 14 cards
+      0.0 / 92.3 min
+      1.0 / 92.3 min
+      2.0 / 92.3 min
+      3.0 / 92.3 min
+      4.0 / 92.3 min
+      5.0 / 92.3 min
+      6.0 / 92.3 min
+      7.0 / 92.3 min
+      8.0 / 92.3 min
+      9.0 / 92.3 min
+     10.0 / 92.3 min
+     11.0 / 92.3 min
+     12.0 / 92.3 min
+     13.0 / 92.3 min
+     14.0 / 92.3 min
+     15.0 / 92.3 min
+     16.0 / 92.3 min
+     17.0 / 92.3 min
+     18.0 / 92.3 min
+     19.0 / 92.3 min
+     20.0 / 92.3 min
+     21.0 / 92.3 min
+     22.0 / 92.3 min
+     23.0 / 92.3 min
+     24.0 / 92.3 min
+     25.0 / 92.3 min
+     26.0 / 92.3 min
+     27.0 / 92.3 min
+     28.0 / 92.3 min
+     29.0 / 92.3 min
+     30.0 / 92.3 min
+     31.0 / 92.3 min
+     32.0 / 92.3 min
+     33.0 / 92.3 min
+     34.0 / 92.3 min
+     35.0 / 92.3 min
+     36.0 / 92.3 min
+     37.0 / 92.3 min
+     38.0 / 92.3 min
+     39.0 / 92.3 min
+     40.0 / 92.3 min
+     41.0 / 92.3 min
+     42.0 / 92.3 min
+     43.0 / 92.3 min
+     44.0 / 92.3 min
+     45.0 / 92.3 min
+     46.0 / 92.3 min
+     47.0 / 92.3 min
+     48.0 / 92.3 min
+     49.0 / 92.3 min
+     50.0 / 92.3 min
+     51.0 / 92.3 min
+     52.0 / 92.3 min
+     53.0 / 92.3 min
+     54.0 / 92.3 min
+     55.0 / 92.3 min
+     56.0 / 92.3 min
+     57.0 / 92.3 min
+     58.0 / 92.3 min
+     59.0 / 92.3 min
+     60.0 / 92.3 min
+     61.0 / 92.3 min
+     62.0 / 92.3 min
+     63.0 / 92.3 min
+     64.0 / 92.3 min
+     65.0 / 92.3 min
+     66.0 / 92.3 min
+     67.0 / 92.3 min
+     68.0 / 92.3 min
+     69.0 / 92.3 min
+     70.0 / 92.3 min
+     71.0 / 92.3 min
+     72.0 / 92.3 min
+     73.0 / 92.3 min
+     74.0 / 92.3 min
+     75.0 / 92.3 min
+     76.0 / 92.3 min
+     77.0 / 92.3 min
+     78.0 / 92.3 min
+     79.0 / 92.3 min
+     80.0 / 92.3 min
+     81.0 / 92.3 min
+     82.0 / 92.3 min
+     83.0 / 92.3 min
+     84.0 / 92.3 min
+     85.0 / 92.3 min
+     86.0 / 92.3 min
+     87.0 / 92.3 min
+     88.0 / 92.3 min
+     89.0 / 92.3 min
+     90.0 / 92.3 min
+     91.0 / 92.3 min
+     92.0 / 92.3 min
 [7/10] thumbnails + metadata
 [8/10] producing 3 Shorts
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
@@ -924,16 +955,16 @@ WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-    aic search failed 'Venetian gold ducat Doge Giovanni Dandolo coin British Museum': 403 for https://api.artic.edu/api/v1/artworks/search
-    met search failed 'Venetian gold ducat Doge Giovanni Dandolo coin British Museum': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'Zecca mint Venice facade Istrian stone canal': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Zecca mint Venice facade Istrian stone canal': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Medieval gold assay touchstone nitric acid test historical': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Medieval gold assay touchstone nitric acid test historical': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Fourteenth century merchant market Constantinople Levant painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Fourteenth century merchant market Constantinople Levant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Saint Mark handing banner to Doge Venetian coin reverse': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Saint Mark handing banner to Doge Venetian coin reverse': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'portrait of Sir Isaac Newton Master of the Mint': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'portrait of Sir Isaac Newton Master of the Mint': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'eighteenth century British gold guinea coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'eighteenth century British gold guinea coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Tower of London mint historic engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Tower of London mint historic engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'eighteenth century silver shillings coins': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'eighteenth century silver shillings coins': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old London financial district ledger book': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old London financial district ledger book': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
@@ -950,16 +981,66 @@ WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-
     met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian gold ducat Doge Giovanni Dandolo coin British Museum': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian gold ducat Doge Giovanni Dandolo coin British Museum': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Zecca mint Venice facade Istrian stone canal': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Zecca mint Venice facade Istrian stone canal': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Medieval gold assay touchstone nitric acid test historical': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Medieval gold assay touchstone nitric acid test historical': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Fourteenth century merchant market Constantinople Levant painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Fourteenth century merchant market Constantinople Levant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Saint Mark handing banner to Doge Venetian coin reverse': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Saint Mark handing banner to Doge Venetian coin reverse': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'portrait of Sir Isaac Newton Master of the Mint': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'portrait of Sir Isaac Newton Master of the Mint': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'eighteenth century British gold guinea coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'eighteenth century British gold guinea coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Tower of London mint historic engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Tower of London mint historic engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'eighteenth century silver shillings coins': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'eighteenth century silver shillings coins': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old London financial district ledger book': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old London financial district ledger book': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+    aic search failed 'Catalan Atlas map depicting Mansa Musa': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'Catalan Atlas map depicting Mansa Musa': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'fourteenth century Cairo architecture historic painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'fourteenth century Cairo architecture historic painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient African gold dust trading artifact': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient African gold dust trading artifact': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'caravan crossing the Sahara desert illustration': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'caravan crossing the Sahara desert illustration': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'medieval Islamic gold dinar coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'medieval Islamic gold dinar coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Catalan Atlas map depicting Mansa Musa': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Catalan Atlas map depicting Mansa Musa': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'fourteenth century Cairo architecture historic painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'fourteenth century Cairo architecture historic painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient African gold dust trading artifact': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient African gold dust trading artifact': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'caravan crossing the Sahara desert illustration': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'caravan crossing the Sahara desert illustration': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'medieval Islamic gold dinar coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'medieval Islamic gold dinar coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
@@ -970,16 +1051,16 @@ WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-    aic search failed 'Venetian Arsenal water gate historical painting Canaletto': 403 for https://api.artic.edu/api/v1/artworks/search
-    met search failed 'Venetian Arsenal water gate historical painting Canaletto': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'Sixteenth century Venetian galley construction engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Sixteenth century Venetian galley construction engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Arsenalotti shipwrights working Venetian basin historical archive': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Arsenalotti shipwrights working Venetian basin historical archive': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian great galley merchant vessel detailed plan illustration': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian great galley merchant vessel detailed plan illustration': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Doge Palace reception of French king historical oil painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Doge Palace reception of French king historical oil painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'raw gold nugget found in river bed': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'raw gold nugget found in river bed': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'ancient Varna gold treasure artifacts Bulgaria': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient Varna gold treasure artifacts Bulgaria': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold leaf foil glowing light museum detail': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold leaf foil glowing light museum detail': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'prehistoric gold ornament Varna cemetery': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'prehistoric gold ornament Varna cemetery': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'macro photograph of raw gold vein quartz': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'macro photograph of raw gold vein quartz': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
@@ -996,81 +1077,35 @@ WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-
     met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
     met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian Arsenal water gate historical painting Canaletto': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian Arsenal water gate historical painting Canaletto': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Sixteenth century Venetian galley construction engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Sixteenth century Venetian galley construction engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Arsenalotti shipwrights working Venetian basin historical archive': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Arsenalotti shipwrights working Venetian basin historical archive': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Venetian great galley merchant vessel detailed plan illustration': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Venetian great galley merchant vessel detailed plan illustration': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Doge Palace reception of French king historical oil painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Doge Palace reception of French king historical oil painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'raw gold nugget found in river bed': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'raw gold nugget found in river bed': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient Varna gold treasure artifacts Bulgaria': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient Varna gold treasure artifacts Bulgaria': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold leaf foil glowing light museum detail': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold leaf foil glowing light museum detail': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'prehistoric gold ornament Varna cemetery': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'prehistoric gold ornament Varna cemetery': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'macro photograph of raw gold vein quartz': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'macro photograph of raw gold vein quartz': collectionapi.metmuseum.org is rate-limiting us; skipping for now
     aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
     aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  super().__init__("LSTM", *args, **kwargs)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-    aic search failed 'Campo San Giacomo di Rialto Venice medieval square painting': 403 for https://api.artic.edu/api/v1/artworks/search
-    met search failed 'Campo San Giacomo di Rialto Venice medieval square painting': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
-    aic search failed 'Medieval money changer desk ledger goose quill illumination': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Medieval money changer desk ledger goose quill illumination': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Sixteenth century Venetian merchants Rialto portico engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Sixteenth century Venetian merchants Rialto portico engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Old bank ledger folio calligraphy debit credit parchment': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Old bank ledger folio calligraphy debit credit parchment': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Rialto bridge and Grand Canal historic market Venice archive': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Rialto bridge and Grand Canal historic market Venice archive': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Campo San Giacomo di Rialto Venice medieval square painting': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Campo San Giacomo di Rialto Venice medieval square painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Medieval money changer desk ledger goose quill illumination': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Medieval money changer desk ledger goose quill illumination': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Sixteenth century Venetian merchants Rialto portico engraving': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Sixteenth century Venetian merchants Rialto portico engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Old bank ledger folio calligraphy debit credit parchment': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Old bank ledger folio calligraphy debit credit parchment': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'Rialto bridge and Grand Canal historic market Venice archive': api.artic.edu is rate-limiting us; skipping for now
-    met search failed 'Rialto bridge and Grand Canal historic market Venice archive': collectionapi.metmuseum.org is rate-limiting us; skipping for now
-    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
-    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
 [9/10] quality check
-   QA PASSED: 86.5 min, -16.0 LUFS, 2 clips
+   QA PASSED: 92.3 min, -16.0 LUFS, 2 clips
 [10/10] uploading to YouTube
     upload 1%
     upload 2%
     upload 3%
+    upload 4%
     upload 5%
     upload 6%
-    upload 7%
     upload 8%
     upload 9%
     upload 10%
     upload 11%
     upload 12%
+    upload 13%
     upload 14%
     upload 15%
     upload 16%
@@ -1087,13 +1122,14 @@ WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-
     upload 28%
     upload 29%
     upload 30%
+    upload 31%
     upload 32%
     upload 33%
     upload 34%
     upload 35%
     upload 36%
-    upload 37%
     upload 38%
+    upload 39%
     upload 40%
     upload 41%
     upload 42%
@@ -1102,14 +1138,15 @@ WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-
     upload 45%
     upload 46%
     upload 47%
+    upload 48%
     upload 49%
     upload 50%
     upload 51%
-    upload 52%
     upload 53%
     upload 54%
     upload 55%
     upload 56%
+    upload 57%
     upload 58%
     upload 59%
     upload 60%
@@ -1117,14 +1154,15 @@ WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-
     upload 62%
     upload 63%
     upload 64%
+    upload 65%
     upload 66%
-    upload 67%
     upload 68%
     upload 69%
     upload 70%
     upload 71%
     upload 72%
     upload 73%
+    upload 74%
     upload 75%
     upload 76%
     upload 77%
@@ -1132,7 +1170,7 @@ WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-
     upload 79%
     upload 80%
     upload 81%
-    upload 82%
+    upload 83%
     upload 84%
     upload 85%
     upload 86%
@@ -1141,15 +1179,16 @@ WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-
     upload 89%
     upload 90%
     upload 91%
+    upload 92%
     upload 93%
     upload 94%
     upload 95%
     upload 96%
-    upload 97%
     upload 98%
     upload 99%
-   https://youtu.be/SlMm8N4hQRw
-   short: https://youtu.be/cr2DV1jPEeQ (public 2026-12-15T16:00:00Z)
-   short: https://youtu.be/u3ZtDyXjFP8 (public 2026-12-16T16:00:00Z)
-   short: https://youtu.be/6LKAwmcfHTU (public 2026-12-17T16:00:00Z)
+    upload 100%
+   https://youtu.be/p3J35cJRuNQ
+   short: https://youtu.be/uQdi-4jCIxY (public 2026-12-18T16:00:00Z)
+   short: https://youtu.be/zqGSWJFOUzI (public 2026-12-19T16:00:00Z)
+   short: https://youtu.be/__fsKMm5z8k (public 2026-12-20T16:00:00Z)
 done.
