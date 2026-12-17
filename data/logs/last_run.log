@@ -1,1 +1,141 @@
-Wednesday: not an episode day (Mon, Tue, Thu). Nothing to do.
+== Adam Smith and the invisible hand: what the father of economics really said
+   -> /home/runner/work/quantengineofficial/quantengineofficial/outputs/adam-smith-and-the-invisible-hand-what-the-father-of-economi
+[1/10] writing script with Claude
+  outline
+    Claude unavailable (Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.); using Gemini for the rest of this run
+    Gemini model: gemini-3.8-flash
+  data charts: 3
+  chapter 1/12: 995 words
+  chapter 2/12: 992 words
+  chapter 3/12: 935 words
+  chapter 4/12: 839 words
+  chapter 5/12: 843 words
+  chapter 6/12: 791 words
+  chapter 7/12: 780 words
+  chapter 8/12: 593 words
+  chapter 9/12: 712 words
+  chapter 10/12: 1001 words
+  chapter 11/12: 888 words
+  chapter 12/12: 930 words
+  cold open
+  science & TTS review
+    applied 3 fixes
+  companion: 6 moments at ~[4.6, 17.0, 27.9, 39.4, 50.0, 61.2] min
+[2/10] narrating 448 sentences on Kaggle (British narrator)
+   kaggle push FAILED: ackages/kaggle/api/kaggle_api_extended.py", line 266, in <module>
+    from ..models.upload_file import UploadFile
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/kaggle/models/upload_file.py", line 22, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+   GPU narration incomplete (0/448): whole episode with Kokoro bm_george
+   voice: {'engine': 'kokoro bm_george (fallback)', 'sentences': 448, 'voiced': 0, 'gpu_minutes': None, 'reason': 'incomplete GPU narration'}
+[2/10] narrating
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 51.2 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/run.py", line 340, in <module>
+    main()
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/run.py", line 177, in main
+    timing = synthesize(script, cfg, out)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/voice.py", line 241, in synthesize
+    voice = make_voice(cfg)
+            ^^^^^^^^^^^^^^^
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/voice.py", line 74, in make_voice
+    return GPU_VOICE if GPU_VOICE is not None else Voice(v["id"], speed or v["speed"])
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/quantengineofficial/quantengineofficial/pipeline/voice.py", line 24, in __init__
+    self.pipe = KPipeline(lang_code=voice_id[0])   # Kokoro voice prefix = language code
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/kokoro/pipeline.py", line 113, in __init__
+    self.g2p = en.G2P(trf=trf, british=lang_code=='b', fallback=fallback, unk='')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/misaki/en.py", line 503, in __init__
+    self.nlp = spacy.load(name, enable=components)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy/__init__.py", line 81, in load
+    return util.load_model(
+           ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy/util.py", line 524, in load_model
+    return load_model_from_package(name, **kwargs)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy/util.py", line 560, in load_model_from_package
+    return cls.load(
+           ^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/en_core_web_sm/__init__.py", line 10, in load
+    return load_model_from_init_py(__file__, **overrides)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy/util.py", line 743, in load_model_from_init_py
+    return load_model_from_path(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy/util.py", line 600, in load_model_from_path
+    nlp = load_model_from_config(
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy/util.py", line 648, in load_model_from_config
+    nlp = lang_cls.from_config(
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy/language.py", line 1861, in from_config
+    nlp = lang_cls(
+          ^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy/language.py", line 192, in __init__
+    util.registry._entry_point_factories.get_all()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/catalogue/__init__.py", line 110, in get_all
+    result.update(self.get_entry_points())
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/catalogue/__init__.py", line 125, in get_entry_points
+    result[entry_point.name] = entry_point.load()
+                               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/importlib/metadata/__init__.py", line 202, in load
+    module = import_module(match.group('module'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/pipeline/__init__.py", line 1, in <module>
+    from .transformer import CuratedTransformer
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/pipeline/transformer.py", line 24, in <module>
+    from ..models.listeners import ListenerStateUtils
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/models/__init__.py", line 1, in <module>
+    from .architectures import (
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/models/architectures.py", line 6, in <module>
+    from curated_transformers.models.albert import AlbertConfig, AlbertEncoder
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/__init__.py", line 3, in <module>
+    from .albert.encoder import AlbertEncoder
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/albert/__init__.py", line 1, in <module>
+    from .config import AlbertConfig, AlbertLayerConfig
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/albert/config.py", line 3, in <module>
+    from ..bert import BertConfig, BertAttentionConfig, BertEmbeddingConfig
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/bert/__init__.py", line 8, in <module>
+    from .encoder import BertEncoder
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/bert/encoder.py", line 11, in <module>
+    from ..output import PyTorchTransformerOutput
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/output.py", line 9, in <module>
+    @torch.jit.script
+     ^^^^^^^^^^^^^^^^
+AttributeError: module 'torch.jit' has no attribute 'script'. Did you mean: '_script'?
