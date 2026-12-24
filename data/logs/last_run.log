@@ -1,1 +1,1160 @@
-Wednesday: not an episode day (Mon, Tue, Thu). Nothing to do.
+== The Bank of England: How a 1694 loan to the Crown created the foundation of modern central banking
+   -> /home/runner/work/quantengineofficial/quantengineofficial/outputs/the-bank-of-england-how-a-1694-loan-to-the-crown-created-the
+[1/10] writing script with Claude
+  outline
+    Claude unavailable (Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.); using Gemini for the rest of this run
+    Gemini model: gemini-3.8-flash
+  data charts: 2
+  chapter 1/12: 876 words
+  chapter 2/12: 855 words
+  chapter 3/12: 817 words
+  chapter 4/12: 1069 words
+  chapter 5/12: 1064 words
+  chapter 6/12: 1054 words
+  chapter 7/12: 819 words
+  chapter 8/12: 868 words
+  chapter 9/12: 935 words
+  chapter 10/12: 792 words
+  chapter 11/12: 780 words
+  chapter 12/12: 667 words
+  cold open
+  science & TTS review
+    applied 5 fixes
+  companion: 6 moments at ~[7.9, 15.6, 28.2, 37.7, 49.2, 60.8] min
+[2/10] narrating 519 sentences on Kaggle (British narrator)
+   kaggle push ok: Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/universalventures/quiet-ledger-voice
+   kaggle: running (2 min)
+   kaggle: complete (19 min)
+   --- kaggle log (last lines) ---
+   [  10.8 min] voiced 328/519
+   [  11.3 min] voiced 352/519
+   [  11.8 min] voiced 368/519
+   [  12.3 min] voiced 392/519
+   [  12.8 min] voiced 408/519
+   [  13.3 min] voiced 424/519
+   [  13.8 min] voiced 440/519
+   [  14.3 min] voiced 456/519
+   [  14.8 min] voiced 472/519
+   [  15.3 min] voiced 488/519
+   [  15.8 min] voiced 488/519
+   [  16.3 min] voiced 504/519
+   [  16.8 min] voiced 516/519
+   [  17.3 min] voiced 519/519
+   [  17.3 min] narration: 519/519 sentences in 17.3 min
+   voice: {'engine': 'qwen', 'sentences': 519, 'voiced': 519, 'gpu_minutes': 17.3}
+[2/10] narrating
+  voiced cold open (63 s)
+  voiced chapter 1/12 -> 7.3 min
+  voiced chapter 2/12 -> 13.4 min
+  voiced chapter 3/12 -> 19.3 min
+  voiced chapter 4/12 -> 26.7 min
+  voiced chapter 5/12 -> 34.3 min
+  voiced chapter 6/12 -> 41.8 min
+  voiced chapter 7/12 -> 47.6 min
+  voiced chapter 8/12 -> 54.1 min
+  voiced chapter 9/12 -> 60.9 min
+  voiced chapter 10/12 -> 66.9 min
+  voiced chapter 11/12 -> 72.6 min
+  voiced chapter 12/12 -> 77.3 min
+   narration: 77.5 min (qwen)
+[3/10] fetching archive imagery, studio footage and drawing data charts
+    aic search failed 'King William III portrait': 403 for https://api.artic.edu/api/v1/artworks/search
+    aic search failed 'Battle of Beachy Head naval painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Battle of Beachy Head naval painting': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'seventeenth century English royal seal': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century English royal seal': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Westminster Palace seventeenth century engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Westminster Palace seventeenth century engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'goldsmith ledger seventeenth century London': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'goldsmith ledger seventeenth century London': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'King Charles II portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'King Charles II portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'London seventeenth century street engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'London seventeenth century street engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Royal Navy seventeenth century warship painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Royal Navy seventeenth century warship painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Exchequer tally sticks England': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Exchequer tally sticks England': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver crown coin William and Mary': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver crown coin William and Mary': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'King William III portrait': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'Battle of Beachy Head naval painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century English royal seal': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century English royal seal': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Westminster Palace seventeenth century engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Westminster Palace seventeenth century engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'goldsmith ledger seventeenth century London': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'goldsmith ledger seventeenth century London': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'King Charles II portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'King Charles II portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'London seventeenth century street engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'London seventeenth century street engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Royal Navy seventeenth century warship painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Royal Navy seventeenth century warship painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Exchequer tally sticks England': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Exchequer tally sticks England': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver crown coin William and Mary': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver crown coin William and Mary': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+   chapter 1: 13 images, 0 clips
+    aic search failed 'seventeenth century London coffeehouse engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century London coffeehouse engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Charles Montagu Earl of Halifax portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Charles Montagu Earl of Halifax portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Charter of the Bank of England 1694': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Charter of the Bank of England 1694': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Exchange Alley London engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Exchange Alley London engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century quill pen and parchment document': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century quill pen and parchment document': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'City of London seventeenth century map': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'William Paterson merchant portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'William Paterson merchant portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Tonnage Act 1694 manuscript': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Tonnage Act 1694 manuscript': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'London merchants guildhall painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'London merchants guildhall painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'English guinea gold coin 1690s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'English guinea gold coin 1690s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century London coffeehouse engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century London coffeehouse engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Charles Montagu Earl of Halifax portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Charles Montagu Earl of Halifax portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Charter of the Bank of England 1694': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Charter of the Bank of England 1694': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Exchange Alley London engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Exchange Alley London engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century quill pen and parchment document': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century quill pen and parchment document': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'City of London seventeenth century map': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'William Paterson merchant portrait': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'William Paterson merchant portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Tonnage Act 1694 manuscript': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Tonnage Act 1694 manuscript': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'London merchants guildhall painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'London merchants guildhall painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'English guinea gold coin 1690s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'English guinea gold coin 1690s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+   chapter 2: 18 images, 0 clips
+    aic search failed 'Grocers Hall London engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Grocers Hall London engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England subscription book 1694': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England subscription book 1694': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Mercers Hall Cheapside engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Mercers Hall Cheapside engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Huguenot silk weaver London engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Huguenot silk weaver London engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century ledger book open': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century ledger book open': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Sir John Houblon first governor portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sir John Houblon first governor portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Cheapside London seventeenth century print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Cheapside London seventeenth century print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'antique wooden cash box iron bound': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'antique wooden cash box iron bound': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'English silver shilling 1694': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'English silver shilling 1694': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'London merchant coat of arms': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'London merchant coat of arms': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Grocers Hall London engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Grocers Hall London engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England subscription book 1694': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England subscription book 1694': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Mercers Hall Cheapside engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Mercers Hall Cheapside engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Huguenot silk weaver London engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Huguenot silk weaver London engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century ledger book open': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century ledger book open': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Sir John Houblon first governor portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sir John Houblon first governor portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Cheapside London seventeenth century print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Cheapside London seventeenth century print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'antique wooden cash box iron bound': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'antique wooden cash box iron bound': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'English silver shilling 1694': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'English silver shilling 1694': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'London merchant coat of arms': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'London merchant coat of arms': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': 403 for https://api.artic.edu/api/v1/artworks/search
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 3: 21 images, 0 clips
+    aic search failed 'Sir Isaac Newton portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sir Isaac Newton portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Great Recoinage silver coins 1696': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Great Recoinage silver coins 1696': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'early Bank of England promissory note 1690s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'early Bank of England promissory note 1690s': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'Exchequer tally stick notched wood': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Exchequer tally stick notched wood': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Tower of London Royal Mint engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Tower of London Royal Mint engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century scale weighing gold coins': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century scale weighing gold coins': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'early printed government annuity bond': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'early printed government annuity bond': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Royal Exchange London interior engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Royal Exchange London interior engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'handwritten banknote signed clerk': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'handwritten banknote signed clerk': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver crown William III 1696': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver crown William III 1696': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Sir Isaac Newton portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sir Isaac Newton portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Great Recoinage silver coins 1696': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Great Recoinage silver coins 1696': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'early Bank of England promissory note 1690s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'early Bank of England promissory note 1690s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Exchequer tally stick notched wood': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Exchequer tally stick notched wood': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Tower of London Royal Mint engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Tower of London Royal Mint engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century scale weighing gold coins': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century scale weighing gold coins': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'early printed government annuity bond': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'early printed government annuity bond': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Royal Exchange London interior engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Royal Exchange London interior engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'handwritten banknote signed clerk': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'handwritten banknote signed clerk': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver crown William III 1696': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver crown William III 1696': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 4: 24 images, 0 clips
+    aic search failed 'South Sea Bubble satirical engraving Hogarth': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'South Sea Bubble satirical engraving Hogarth': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'South Sea House London print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'South Sea House London print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Robert Walpole portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Robert Walpole portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'crowd in Exchange Alley 1720 engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'crowd in Exchange Alley 1720 engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'South Sea Company stock certificate 1720': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'South Sea Company stock certificate 1720': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'The Bubblers Medley 1720 broadsheet': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'The Bubblers Medley 1720 broadsheet': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'eighteenth century London tavern interior': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'eighteenth century London tavern interior': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Threadneedle Street early drawing': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Threadneedle Street early drawing': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold five guinea coin George I': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold five guinea coin George I': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'satirical cartoon finance eighteenth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'satirical cartoon finance eighteenth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'South Sea Bubble satirical engraving Hogarth': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'South Sea Bubble satirical engraving Hogarth': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'South Sea House London print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'South Sea House London print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Robert Walpole portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Robert Walpole portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'crowd in Exchange Alley 1720 engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'crowd in Exchange Alley 1720 engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'South Sea Company stock certificate 1720': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'South Sea Company stock certificate 1720': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'The Bubblers Medley 1720 broadsheet': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'The Bubblers Medley 1720 broadsheet': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'eighteenth century London tavern interior': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'eighteenth century London tavern interior': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Threadneedle Street early drawing': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Threadneedle Street early drawing': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold five guinea coin George I': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold five guinea coin George I': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'satirical cartoon finance eighteenth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'satirical cartoon finance eighteenth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 5: 21 images, 0 clips
+    aic search failed 'Bank of England Threadneedle Street facade Soane': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Threadneedle Street facade Soane': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Sir John Soane architect portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sir John Soane architect portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Consols Transfer Office painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Consols Transfer Office painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Rotunda drawing Soane': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Rotunda drawing Soane': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Gordon Riots 1780 engraving London': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'Bank of England night watch guard illustration': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England night watch guard illustration': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'eighteenth century bank vault door iron': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'eighteenth century bank vault door iron': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England architectural cross section Soane': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England architectural cross section Soane': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold bullion bars stacked antique': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold bullion bars stacked antique': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Threadneedle Street eighteenth century watercolor': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Threadneedle Street eighteenth century watercolor': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Threadneedle Street facade Soane': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Threadneedle Street facade Soane': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Sir John Soane architect portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Sir John Soane architect portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Consols Transfer Office painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Consols Transfer Office painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Rotunda drawing Soane': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Rotunda drawing Soane': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Gordon Riots 1780 engraving London': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'Bank of England night watch guard illustration': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England night watch guard illustration': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'eighteenth century bank vault door iron': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'eighteenth century bank vault door iron': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England architectural cross section Soane': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England architectural cross section Soane': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold bullion bars stacked antique': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold bullion bars stacked antique': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Threadneedle Street eighteenth century watercolor': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Threadneedle Street eighteenth century watercolor': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': 403 for https://api.artic.edu/api/v1/artworks/search
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 6: 27 images, 0 clips
+    aic search failed 'James Gillray cartoon Old Lady of Threadneedle Street': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'James Gillray cartoon Old Lady of Threadneedle Street': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'William Pitt the Younger portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'William Pitt the Younger portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank Restriction Act 1797 document': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank Restriction Act 1797 document': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'one pound Bank of England note 1797': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'one pound Bank of England note 1797': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'French invasion Fishguard 1797 print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'French invasion Fishguard 1797 print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England cash counter crowd engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England cash counter crowd engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold sovereign coin George III': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold sovereign coin George III': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'Napoleonic war soldiers London engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Napoleonic war soldiers London engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'British Treasury warrant 1790s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'British Treasury warrant 1790s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'antique iron bound bank chest open': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'antique iron bound bank chest open': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'James Gillray cartoon Old Lady of Threadneedle Street': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'James Gillray cartoon Old Lady of Threadneedle Street': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'William Pitt the Younger portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'William Pitt the Younger portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank Restriction Act 1797 document': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank Restriction Act 1797 document': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'one pound Bank of England note 1797': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'one pound Bank of England note 1797': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'French invasion Fishguard 1797 print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'French invasion Fishguard 1797 print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England cash counter crowd engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England cash counter crowd engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold sovereign coin George III': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold sovereign coin George III': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Napoleonic war soldiers London engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Napoleonic war soldiers London engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'British Treasury warrant 1790s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'British Treasury warrant 1790s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'antique iron bound bank chest open': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'antique iron bound bank chest open': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 7: 21 images, 0 clips
+    aic search failed 'George Cruikshank Bank Restriction Note 1819': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'George Cruikshank Bank Restriction Note 1819': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Portal paper mill Laverstoke engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Portal paper mill Laverstoke engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England watermark antique paper': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England watermark antique paper': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'counterfeit English banknote early nineteenth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'counterfeit English banknote early nineteenth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Benedetto Pistrucci gold sovereign 1817': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Benedetto Pistrucci gold sovereign 1817': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'copperplate printing press nineteenth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'copperplate printing press nineteenth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bullion Report 1810 title page': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bullion Report 1810 title page': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England note five pounds 1820s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England note five pounds 1820s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'engraver at work nineteenth century print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'engraver at work nineteenth century print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Saint George and dragon cameo Pistrucci': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Saint George and dragon cameo Pistrucci': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'George Cruikshank Bank Restriction Note 1819': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'George Cruikshank Bank Restriction Note 1819': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Portal paper mill Laverstoke engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Portal paper mill Laverstoke engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England watermark antique paper': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England watermark antique paper': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'counterfeit English banknote early nineteenth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'counterfeit English banknote early nineteenth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Benedetto Pistrucci gold sovereign 1817': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Benedetto Pistrucci gold sovereign 1817': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'copperplate printing press nineteenth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'copperplate printing press nineteenth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bullion Report 1810 title page': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bullion Report 1810 title page': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England note five pounds 1820s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England note five pounds 1820s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'engraver at work nineteenth century print': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'engraver at work nineteenth century print': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Saint George and dragon cameo Pistrucci': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Saint George and dragon cameo Pistrucci': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 8: 21 images, 0 clips
+    aic search failed 'Lombard Street London panic 1866 crowd engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Lombard Street London panic 1866 crowd engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Walter Bagehot portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Walter Bagehot portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Overend Gurney and Company suspended payment notice': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Overend Gurney and Company suspended payment notice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Parlour meeting engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Parlour meeting engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank Charter Act 1844 text page': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank Charter Act 1844 text page': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'City of London Victorian crowd street scene': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'City of London Victorian crowd street scene': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Victorian ledger book Bank of England': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Victorian ledger book Bank of England': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England discount office engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England discount office engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Lombard Street street sign Victorian photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Lombard Street street sign Victorian photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Victorian gold sovereign coin Victoria': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Victorian gold sovereign coin Victoria': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Lombard Street London panic 1866 crowd engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Lombard Street London panic 1866 crowd engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Walter Bagehot portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Walter Bagehot portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Overend Gurney and Company suspended payment notice': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Overend Gurney and Company suspended payment notice': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Parlour meeting engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Parlour meeting engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank Charter Act 1844 text page': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank Charter Act 1844 text page': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'City of London Victorian crowd street scene': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'City of London Victorian crowd street scene': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Victorian ledger book Bank of England': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Victorian ledger book Bank of England': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England discount office engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England discount office engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Lombard Street street sign Victorian photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Lombard Street street sign Victorian photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Victorian gold sovereign coin Victoria': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Victorian gold sovereign coin Victoria': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': 403 for https://api.artic.edu/api/v1/artworks/search
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+   chapter 9: 21 images, 0 clips
+    aic search failed 'Bank of England Court Room painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Court Room painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'William Lidderdale Governor portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'William Lidderdale Governor portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Baring Brothers bank London photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Baring Brothers bank London photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Victorian telegraph office London': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Victorian telegraph office London': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Royal Exchange London late nineteenth century photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Royal Exchange London late nineteenth century photo': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'Bank of England bullion vault historical photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England bullion vault historical photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Victorian merchant ships London docks': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Victorian merchant ships London docks': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England clerks Victorian photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England clerks Victorian photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold bars stack Victorian treasury': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold bars stack Victorian treasury': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'world map British Empire trade routes 1890': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'world map British Empire trade routes 1890': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Court Room painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Court Room painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'William Lidderdale Governor portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'William Lidderdale Governor portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Baring Brothers bank London photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Baring Brothers bank London photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Victorian telegraph office London': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Victorian telegraph office London': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Royal Exchange London late nineteenth century photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Royal Exchange London late nineteenth century photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England bullion vault historical photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England bullion vault historical photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Victorian merchant ships London docks': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Victorian merchant ships London docks': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England clerks Victorian photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England clerks Victorian photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold bars stack Victorian treasury': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold bars stack Victorian treasury': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'world map British Empire trade routes 1890': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'world map British Empire trade routes 1890': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+   chapter 10: 22 images, 0 clips
+    aic search failed 'Montagu Norman Governor portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Montagu Norman Governor portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Clement Attlee portrait 1945': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Clement Attlee portrait 1945': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England rebuilding Herbert Baker 1930s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England rebuilding Herbert Baker 1930s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Act 1946 document': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Act 1946 document': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Threadneedle Street 1930s photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Threadneedle Street 1930s photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Monetary Policy Committee meeting table modern': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Monetary Policy Committee meeting table modern': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Gordon Brown press conference 1997 photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Gordon Brown press conference 1997 photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'pound sterling banknotes twentieth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'pound sterling banknotes twentieth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'London financial district 1950s photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'London financial district 1950s photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England entrance Threadneedle Street 1970s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England entrance Threadneedle Street 1970s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'Montagu Norman Governor portrait': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Montagu Norman Governor portrait': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Clement Attlee portrait 1945': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Clement Attlee portrait 1945': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England rebuilding Herbert Baker 1930s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England rebuilding Herbert Baker 1930s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Act 1946 document': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Act 1946 document': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Threadneedle Street 1930s photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Threadneedle Street 1930s photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Monetary Policy Committee meeting table modern': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Monetary Policy Committee meeting table modern': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Gordon Brown press conference 1997 photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Gordon Brown press conference 1997 photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'pound sterling banknotes twentieth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'pound sterling banknotes twentieth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'London financial district 1950s photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'London financial district 1950s photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England entrance Threadneedle Street 1970s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England entrance Threadneedle Street 1970s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+   chapter 11: 21 images, 1 clips
+    aic search failed 'Bank of England subterranean gold vaults contemporary': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England subterranean gold vaults contemporary': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Threadneedle Street evening twilight': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Threadneedle Street evening twilight': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold bars stacked underground vault modern photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold bars stacked underground vault modern photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'City of London skyline historical and modern blend': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'City of London skyline historical and modern blend': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England coat of arms stone carving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England coat of arms stone carving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Threadneedle Street lamppost night photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Threadneedle Street lamppost night photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'original 1694 charter document Bank of England': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'original 1694 charter document Bank of England': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient ledger book resting on mahogany table': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient ledger book resting on mahogany table': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England statue of Sir John Houblon': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England statue of Sir John Houblon': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'antique brass scale resting on green leather desk': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'antique brass scale resting on green leather desk': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England subterranean gold vaults contemporary': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England subterranean gold vaults contemporary': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Threadneedle Street evening twilight': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Threadneedle Street evening twilight': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold bars stacked underground vault modern photo': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold bars stacked underground vault modern photo': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'City of London skyline historical and modern blend': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'City of London skyline historical and modern blend': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England coat of arms stone carving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England coat of arms stone carving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Threadneedle Street lamppost night photograph': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Threadneedle Street lamppost night photograph': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'original 1694 charter document Bank of England': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'original 1694 charter document Bank of England': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'ancient ledger book resting on mahogany table': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'ancient ledger book resting on mahogany table': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England statue of Sir John Houblon': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England statue of Sir John Houblon': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'antique brass scale resting on green leather desk': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'antique brass scale resting on green leather desk': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+   chapter 12: 17 images, 1 clips
+[4/10] composing ambient score
+[5/10] mixing voice and score
+[6/10] rendering video
+  430 shots, 2 clips, 14 cards
+      0.0 / 77.5 min
+      1.0 / 77.5 min
+      2.0 / 77.5 min
+      3.0 / 77.5 min
+      4.0 / 77.5 min
+      5.0 / 77.5 min
+      6.0 / 77.5 min
+      7.0 / 77.5 min
+      8.0 / 77.5 min
+      9.0 / 77.5 min
+     10.0 / 77.5 min
+     11.0 / 77.5 min
+     12.0 / 77.5 min
+     13.0 / 77.5 min
+     14.0 / 77.5 min
+     15.0 / 77.5 min
+     16.0 / 77.5 min
+     17.0 / 77.5 min
+     18.0 / 77.5 min
+     19.0 / 77.5 min
+     20.0 / 77.5 min
+     21.0 / 77.5 min
+     22.0 / 77.5 min
+     23.0 / 77.5 min
+     24.0 / 77.5 min
+     25.0 / 77.5 min
+     26.0 / 77.5 min
+     27.0 / 77.5 min
+     28.0 / 77.5 min
+     29.0 / 77.5 min
+     30.0 / 77.5 min
+     31.0 / 77.5 min
+     32.0 / 77.5 min
+     33.0 / 77.5 min
+     34.0 / 77.5 min
+     35.0 / 77.5 min
+     36.0 / 77.5 min
+     37.0 / 77.5 min
+     38.0 / 77.5 min
+     39.0 / 77.5 min
+     40.0 / 77.5 min
+     41.0 / 77.5 min
+     42.0 / 77.5 min
+     43.0 / 77.5 min
+     44.0 / 77.5 min
+     45.0 / 77.5 min
+     46.0 / 77.5 min
+     47.0 / 77.5 min
+     48.0 / 77.5 min
+     49.0 / 77.5 min
+     50.0 / 77.5 min
+     51.0 / 77.5 min
+     52.0 / 77.5 min
+     53.0 / 77.5 min
+     54.0 / 77.5 min
+     55.0 / 77.5 min
+     56.0 / 77.5 min
+     57.0 / 77.5 min
+     58.0 / 77.5 min
+     59.0 / 77.5 min
+     60.0 / 77.5 min
+     61.0 / 77.5 min
+     62.0 / 77.5 min
+     63.0 / 77.5 min
+     64.0 / 77.5 min
+     65.0 / 77.5 min
+     66.0 / 77.5 min
+     67.0 / 77.5 min
+     68.0 / 77.5 min
+     69.0 / 77.5 min
+     70.0 / 77.5 min
+     71.0 / 77.5 min
+     72.0 / 77.5 min
+     73.0 / 77.5 min
+     74.0 / 77.5 min
+     75.0 / 77.5 min
+     76.0 / 77.5 min
+     77.0 / 77.5 min
+[7/10] thumbnails + metadata
+[8/10] producing 3 Shorts
+    aic search failed 'Mercers Hall London seventeenth century engraving': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'Mercers Hall London seventeenth century engraving': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'Bank of England founding charter 1694 manuscript': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England founding charter 1694 manuscript': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Amsterdam Coffee House Bartholomew Lane seventeenth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Amsterdam Coffee House Bartholomew Lane seventeenth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'King William III portrait Whitehall Palace': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'King William III portrait Whitehall Palace': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century English Exchequer tallies wood ledger': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century English Exchequer tallies wood ledger': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Mercers Hall London seventeenth century engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Mercers Hall London seventeenth century engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England founding charter 1694 manuscript': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England founding charter 1694 manuscript': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Amsterdam Coffee House Bartholomew Lane seventeenth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Amsterdam Coffee House Bartholomew Lane seventeenth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'King William III portrait Whitehall Palace': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'King William III portrait Whitehall Palace': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century English Exchequer tallies wood ledger': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century English Exchequer tallies wood ledger': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'Isaac Newton portrait Royal Mint Warden': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Isaac Newton portrait Royal Mint Warden': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Tower of London coining press seventeenth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Tower of London coining press seventeenth century': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'clipped silver shilling seventeenth century England': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'clipped silver shilling seventeenth century England': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Great Recoinage 1696 milled silver crown coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Great Recoinage 1696 milled silver crown coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century London tavern interior engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century London tavern interior engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Isaac Newton portrait Royal Mint Warden': 403 for https://api.artic.edu/api/v1/artworks/search
+    met search failed 'Isaac Newton portrait Royal Mint Warden': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Tower of London coining press seventeenth century': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Tower of London coining press seventeenth century': 410 for https://collectionapi.metmuseum.org/public/collection/v1/search
+    aic search failed 'clipped silver shilling seventeenth century England': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'clipped silver shilling seventeenth century England': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Great Recoinage 1696 milled silver crown coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Great Recoinage 1696 milled silver crown coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'seventeenth century London tavern interior engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'seventeenth century London tavern interior engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'James Gillray political cartoon Old Lady of Threadneedle Street 1797': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'James Gillray political cartoon Old Lady of Threadneedle Street 1797': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England one pound banknote 1797': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England one pound banknote 1797': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'William Pitt the Younger portrait 1790s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'William Pitt the Younger portrait 1790s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Fishguard French landing 1797 Black Legion fencibles': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Fishguard French landing 1797 Black Legion fencibles': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Threadneedle Street eighteenth century engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Threadneedle Street eighteenth century engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold coin': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'merchant painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'still life candle': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'old city at night painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'gold': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'money changer': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'money changer': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'James Gillray political cartoon Old Lady of Threadneedle Street 1797': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'James Gillray political cartoon Old Lady of Threadneedle Street 1797': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England one pound banknote 1797': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England one pound banknote 1797': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'William Pitt the Younger portrait 1790s': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'William Pitt the Younger portrait 1790s': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Fishguard French landing 1797 Black Legion fencibles': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Fishguard French landing 1797 Black Legion fencibles': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'Bank of England Threadneedle Street eighteenth century engraving': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'Bank of England Threadneedle Street eighteenth century engraving': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'gold coin': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'silver coin ancient': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'silver coin ancient': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'merchant painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'still life candle': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'harbor ships painting': api.artic.edu is rate-limiting us; skipping for now
+    met search failed 'harbor ships painting': collectionapi.metmuseum.org is rate-limiting us; skipping for now
+    aic search failed 'old city at night painting': api.artic.edu is rate-limiting us; skipping for now
+    aic search failed 'gold': api.artic.edu is rate-limiting us; skipping for now
+[9/10] quality check
+   QA PASSED: 77.5 min, -16.1 LUFS, 2 clips
+[10/10] uploading to YouTube
+    upload 1%
+    upload 2%
+    upload 4%
+    upload 5%
+    upload 6%
+    upload 7%
+    upload 9%
+    upload 10%
+    upload 11%
+    upload 12%
+    upload 14%
+    upload 15%
+    upload 16%
+    upload 17%
+    upload 19%
+    upload 20%
+    upload 21%
+    upload 22%
+    upload 24%
+    upload 25%
+    upload 26%
+    upload 27%
+    upload 28%
+    upload 30%
+    upload 31%
+    upload 32%
+    upload 33%
+    upload 35%
+    upload 36%
+    upload 37%
+    upload 38%
+    upload 40%
+    upload 41%
+    upload 42%
+    upload 43%
+    upload 45%
+    upload 46%
+    upload 47%
+    upload 48%
+    upload 50%
+    upload 51%
+    upload 52%
+    upload 53%
+    upload 54%
+    upload 56%
+    upload 57%
+    upload 58%
+    upload 59%
+    upload 61%
+    upload 62%
+    upload 63%
+    upload 64%
+    upload 66%
+    upload 67%
+    upload 68%
+    upload 69%
+    upload 71%
+    upload 72%
+    upload 73%
+    upload 74%
+    upload 76%
+    upload 77%
+    upload 78%
+    upload 79%
+    upload 80%
+    upload 82%
+    upload 83%
+    upload 84%
+    upload 85%
+    upload 87%
+    upload 88%
+    upload 89%
+    upload 90%
+    upload 92%
+    upload 93%
+    upload 94%
+    upload 95%
+    upload 97%
+    upload 98%
+    upload 99%
+   https://youtu.be/FuZJzKSY86E
+   short: https://youtu.be/0GADlBvFR7Y (public 2026-12-25T16:00:00Z)
+   short: https://youtu.be/Joe_UhzqYM0 (public 2026-12-26T16:00:00Z)
+   short: https://youtu.be/AIbskGjf7GQ (public 2026-12-27T16:00:00Z)
+done.
